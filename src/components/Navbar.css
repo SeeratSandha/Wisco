@@ -1,0 +1,54 @@
+.navbar {
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0.2px; /* reduced from 15px 50px */
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .navbar-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-left: 65px;
+    color: #010e1a;
+  }
+  
+  .navbar-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    margin-right: 20px;
+  }
+  
+  .navbar-links li {
+    font-size: 1rem;
+    cursor: pointer;
+    color: #333;
+    transition: color 0.3s;
+  }
+  
+  .navbar-links li:hover {
+    color: #010910;
+  }
+  
+  .register-btn {
+    padding: 10px 10px;
+    font-size: 0.9rem;
+    background-color: #01070e;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .register-btn:hover {
+    background-color: #333435;
+  }

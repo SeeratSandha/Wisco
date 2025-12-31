@@ -1,0 +1,8 @@
+/* App.css */
+
+.App {
+  background-color: #ffffff; /* white background for whole page */
+  color: #333; /* default text color */
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+}
