@@ -8,21 +8,24 @@
     text-align: center;
     padding: 40px;
     margin: 60px;            /* space around hero */
-  
+    margin-top: 120px;
     box-sizing: border-box;
     box-shadow: 0 15px 30px rgba(0,0,0,0.1); /* subtle shadow */
     background: 
-      linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), /* dim overlay */
+      linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), /* dim overlay */
       url('/beige.jpeg') center/cover no-repeat; /* background image */
+      font-family: 'Montserrat', sans-serif; 
   }
   
   .hero-section h1 {
     font-size: 3rem;
     color: white;
     margin-bottom: 15px;
+    font-family: 'Montserrat', sans-serif;
   }
   
   .hero-section p {
     font-size: 1.2rem;
     color: white;
+    font-family: 'Roboto', sans-serif;
   }

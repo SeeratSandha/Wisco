@@ -4,10 +4,11 @@
     justify-content: space-between;
     align-items: center;
     padding: 15px 0.2px; /* reduced from 15px 50px */
-    background-color: #ffffff;
-    position: sticky;
+    background-color:transparent;
+    position: absolute;
     top: 0;
     z-index: 1000;
+    margin-top:10px;
   }
   
   .navbar-logo {
@@ -30,7 +31,7 @@
   .navbar-links li {
     font-size: 1rem;
     cursor: pointer;
-    color: #333;
+    color: #000000;
     transition: color 0.3s;
   }
   
@@ -39,16 +40,19 @@
   }
   
   .register-btn {
-    padding: 10px 10px;
+    padding: 10px 20px;
     font-size: 0.9rem;
-    background-color: #01070e;
-    border: none;
-    border-radius: 6px;
-    color: white;
-    cursor: pointer;
-    transition: 0.3s;
-  }
+  background-color: #000000;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+  
   
   .register-btn:hover {
-    background-color: #333435;
+    background-color: #252627;
+    transform: translateY(-2px);
   }

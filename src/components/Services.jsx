@@ -1,4 +1,5 @@
 import ServiceCard from "./ServicesCard";
+import { Link } from "react-router-dom";
 import "./Services.css";
 
 export default function Services() {
@@ -9,7 +10,7 @@ export default function Services() {
         {/* LEFT SIDE */}
         <div className="services-left">
           <h2>Services We Offer</h2>
-          <p>We are a greta comapny offer the milestonefor ones who are strugling with their careers and looking for the wayout to be something valauble</p>
+          <p>Unlock your potential with expert mentorship, career insights, and personalized guidance.</p>
 
           <ServiceCard
             title="Basic"
@@ -22,7 +23,10 @@ export default function Services() {
           <ServiceCard
             title="Advanced"
             description="Complete professional support."
-          />
+           />
+          <Link to="/services" className="learn-more-btn">
+            Learn More
+          </Link>
         </div>
 
         {/* RIGHT SIDE */}

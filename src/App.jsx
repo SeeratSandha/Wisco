@@ -1,16 +1,15 @@
-import React from "react";
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Services from "./components/Services";
+import { Routes, Route } from "react-router-dom";
+import LandingPage from "./components/LandingPage";
+import LearnMoreServices from "./components/LearnMoreServices";
+
 import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <Navbar />
-      <Hero />
-      <Services />
-    </div>
+    <Routes>
+      <Route path="/" element={<LandingPage />} />
+      <Route path="/services" element={<LearnMoreServices />} />
+    </Routes>
   );
 }
 

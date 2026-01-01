@@ -14,13 +14,13 @@
   
   .card-header h3 {
     font-size: 1.3rem;
-    font-weight: 500; 
+    font-weight: 200; 
     margin: 0;
   }
   
   .toggle-sign {
     font-size: 1.6rem;
-    font-weight: bold;
+    font-weight: 200;
   }
   
   .card-description {

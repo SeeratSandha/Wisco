@@ -20,17 +20,24 @@
   .services-left {
     flex: 1;
     display: flex;
-    font-weight: 300;
+    font-weight: 200;
     flex-direction: column;
   }
   
   .services-left h2 {
     font-size: 2.6rem;
+    font-family: 'Montserrat', sans-serif;
     font-weight: 300;
     margin-bottom: 30px;
     color: #000000;
   }
-  
+  .services-left p
+   {
+    font-size: 1.1rem;
+    font-family: 'Roboto', sans-serif;
+    color: #494947;
+    line-height: 1.6;
+  }
 
   /* RIGHT SIDE */
   .services-right {
@@ -47,4 +54,21 @@
     object-fit: cover;
    
     
+  }
+
+  .learn-more-btn {
+    margin-top: 30px;
+    width: fit-content;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background-color: #000000;
+    color: white;
+    text-decoration: none;
+    font-weight: 300;
+    transition: all 0.3s ease;
+  }
+  
+  .learn-more-btn:hover {
+    background-color: #313234;
+    transform: translateY(-2px);
   }
